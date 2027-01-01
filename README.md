@@ -1,0 +1,1 @@
+# renovation-guide-hq-small-kitchen-ideas-2027
